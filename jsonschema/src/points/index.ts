@@ -13,6 +13,7 @@ import { StreetLamp } from "./street-lamp";
 import { Tree } from "./tree";
 import { BicycleParking } from "./bicycle-parking";
 import { StreetCabinet } from "./street-cabinet";
+import { PublicTransportPlatformPoint } from "./public-transport-platform";
 import { PublicTransportShelterPoint } from "./public-transport-shelter";
 
 export type Point =
@@ -25,5 +26,6 @@ export type Point =
   | Bollard
   | StreetLamp
   | StreetCabinet
+  | PublicTransportPlatformPoint
   | PublicTransportShelterPoint
   | Tree;

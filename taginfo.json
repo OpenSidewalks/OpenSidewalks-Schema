@@ -2,7 +2,7 @@
 	"$schema": "https://raw.githubusercontent.com/taginfo/taginfo-projects/master/taginfo-project-schema.json",
 	"data_format": 1,
 	"data_url": "https://raw.githubusercontent.com/OpenSidewalks/OpenSidewalks-Schema/main/taginfo.json",
-	"data_updated": "20260715T000000Z",
+	"data_updated": "20261208T000000Z",
 	"project": {
 		"name": "OpenSidewalks Schema",
 		"description": "An open pedestrian transportation network data standard for describing and sharing accessible pedestrian infrastructure and adjacent features.",
@@ -179,6 +179,7 @@
 		{ "key": "natural", "value": "wood", "object_types": ["area"] },
 		{ "key": "opening_hours", "object_types": ["area"] },
 		{ "key": "power", "value": "pole", "object_types": ["node"] },
+		{ "key": "public_transport", "value": "platform", "object_types": ["node"] },
 		{ "key": "service", "value": "alley", "object_types": ["way"] },
 		{ "key": "service", "value": "driveway", "object_types": ["way"] },
 		{ "key": "service", "value": "parking_aisle", "object_types": ["way"] },

@@ -917,6 +917,113 @@
             ],
             "type": "object"
         },
+        "PublicTransportPlatformPoint": {
+            "additionalProperties": false,
+            "description": "A place for passengers to wait for or board public transport.",
+            "properties": {
+                "bbox": {
+                    "anyOf": [
+                        {
+                            "items": [
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ],
+                            "maxItems": 4,
+                            "minItems": 4,
+                            "type": "array"
+                        },
+                        {
+                            "items": [
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ],
+                            "maxItems": 6,
+                            "minItems": 6,
+                            "type": "array"
+                        }
+                    ],
+                    "description": "Bounding box of the coordinate range of the object's Geometries, Features, or Feature Collections.\nThe value of the bbox member is an array of length 2*n where n is the number of dimensions\nrepresented in the contained geometries, with all axes of the most southwesterly point\nfollowed by all axes of the more northeasterly point.\nThe axes order of a bbox follows the axes order of geometries.\nhttps://tools.ietf.org/html/rfc7946#section-5"
+                },
+                "geometry": {
+                    "$ref": "#/definitions/GeoJSON.Point",
+                    "description": "The feature's geometry"
+                },
+                "id": {
+                    "description": "A value that uniquely identifies this feature in a\nhttps://tools.ietf.org/html/rfc7946#section-3.2.",
+                    "type": [
+                        "string",
+                        "number"
+                    ]
+                },
+                "properties": {
+                    "$ref": "#/definitions/PublicTransportPlatformPointFields",
+                    "description": "Properties associated with this feature."
+                },
+                "type": {
+                    "description": "Specifies the type of GeoJSON object.",
+                    "enum": [
+                        "Feature"
+                    ],
+                    "type": "string"
+                }
+            },
+            "required": [
+                "geometry",
+                "properties",
+                "type"
+            ],
+            "type": "object"
+        },
+        "PublicTransportPlatformPointFields": {
+            "additionalProperties": false,
+            "patternProperties": {
+                "^ext:.*$": {
+                }
+            },
+            "properties": {
+                "_id": {
+                    "minLength": 1,
+                    "type": "string"
+                },
+                "public_transport": {
+                    "enum": [
+                        "platform"
+                    ],
+                    "type": "string"
+                }
+            },
+            "required": [
+                "_id",
+                "public_transport"
+            ],
+            "type": "object"
+        },
         "PublicTransportShelterPoint": {
             "additionalProperties": false,
             "description": "A shelter for waiting public transit passengers, mapped as a point.",
@@ -1536,6 +1643,10 @@
                     {
                         "$ref": "#/definitions/StreetCabinet",
                         "description": "A ground-level utility equipment enclosure."
+                    },
+                    {
+                        "$ref": "#/definitions/PublicTransportPlatformPoint",
+                        "description": "A place for passengers to wait for or board public transport."
                     },
                     {
                         "$ref": "#/definitions/PublicTransportShelterPoint",
