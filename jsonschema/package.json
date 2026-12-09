@@ -1,5 +1,8 @@
 {
   "version": "0.4.0",
+  "overrides": {
+    "glob": "14.0.6"
+  },
   "devDependencies": {
     "prettier": "^3.10.2",
     "typescript": "^5.5.4"
