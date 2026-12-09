@@ -1469,7 +1469,7 @@
         },
         "CustomEdge": {
             "additionalProperties": false,
-            "description": "A custom edge is a user-defined, traversible LineString feature. It can represent any custom path (e.g., temporary detour route).",
+            "description": "A custom edge is a user-defined, traversable LineString feature. It can represent any custom path (e.g., temporary detour route).",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -17668,7 +17668,7 @@
                     },
                     {
                         "$ref": "#/definitions/CustomEdge",
-                        "description": "A custom edge is a user-defined, traversible LineString feature. It can represent any custom path (e.g., temporary detour route)."
+                        "description": "A custom edge is a user-defined, traversable LineString feature. It can represent any custom path (e.g., temporary detour route)."
                     }
                 ]
             },

@@ -2236,7 +2236,7 @@
         },
         "CustomEdge": {
             "additionalProperties": false,
-            "description": "A custom edge is a user-defined, traversible LineString feature. It can represent any custom path (e.g., temporary detour route).",
+            "description": "A custom edge is a user-defined, traversable LineString feature. It can represent any custom path (e.g., temporary detour route).",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -2466,7 +2466,7 @@
         },
         "CustomNode": {
             "additionalProperties": false,
-            "description": "A custom node is a user-defined Point feature which is part of the traversible graph.",
+            "description": "A custom node is a user-defined Point feature which is part of the traversable graph.",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -2769,7 +2769,7 @@
         },
         "CustomZone": {
             "additionalProperties": false,
-            "description": "A custom zone is a user-defined Polygon feature which is traversible. It can represent any custom zone (e.g., a public grassy zone).",
+            "description": "A custom zone is a user-defined Polygon feature which is traversable. It can represent any custom zone (e.g., a public grassy zone).",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -21344,15 +21344,15 @@
                     },
                     {
                         "$ref": "#/definitions/CustomEdge",
-                        "description": "A custom edge is a user-defined, traversible LineString feature. It can represent any custom path (e.g., temporary detour route)."
+                        "description": "A custom edge is a user-defined, traversable LineString feature. It can represent any custom path (e.g., temporary detour route)."
                     },
                     {
                         "$ref": "#/definitions/CustomNode",
-                        "description": "A custom node is a user-defined Point feature which is part of the traversible graph."
+                        "description": "A custom node is a user-defined Point feature which is part of the traversable graph."
                     },
                     {
                         "$ref": "#/definitions/CustomZone",
-                        "description": "A custom zone is a user-defined Polygon feature which is traversible. It can represent any custom zone (e.g., a public grassy zone)."
+                        "description": "A custom zone is a user-defined Polygon feature which is traversable. It can represent any custom zone (e.g., a public grassy zone)."
                     },
                     {
                         "$ref": "#/definitions/CustomLine",

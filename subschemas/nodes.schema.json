@@ -240,7 +240,7 @@
         },
         "CustomNode": {
             "additionalProperties": false,
-            "description": "A custom node is a user-defined Point feature which is part of the traversible graph.",
+            "description": "A custom node is a user-defined Point feature which is part of the traversable graph.",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -1033,7 +1033,7 @@
                     },
                     {
                         "$ref": "#/definitions/CustomNode",
-                        "description": "A custom node is a user-defined Point feature which is part of the traversible graph."
+                        "description": "A custom node is a user-defined Point feature which is part of the traversable graph."
                     }
                 ]
             },
