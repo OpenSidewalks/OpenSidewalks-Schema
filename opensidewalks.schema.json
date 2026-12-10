@@ -125,7 +125,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -139,7 +139,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -162,7 +162,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -176,7 +176,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -246,7 +246,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -260,7 +260,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -415,7 +415,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -429,7 +429,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -452,7 +452,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -466,7 +466,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -536,7 +536,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -550,7 +550,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -719,7 +719,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -733,7 +733,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -756,7 +756,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -770,7 +770,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -840,7 +840,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -854,7 +854,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1004,7 +1004,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1018,7 +1018,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1041,7 +1041,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1055,7 +1055,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1125,7 +1125,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -1139,7 +1139,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3182,7 +3182,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3196,7 +3196,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3219,7 +3219,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3233,7 +3233,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3303,7 +3303,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3317,7 +3317,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3472,7 +3472,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3486,7 +3486,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3509,7 +3509,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3523,7 +3523,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3593,7 +3593,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3607,7 +3607,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3776,7 +3776,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3790,7 +3790,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3813,7 +3813,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3827,7 +3827,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3897,7 +3897,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -3911,7 +3911,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4061,7 +4061,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4075,7 +4075,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4098,7 +4098,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4112,7 +4112,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4182,7 +4182,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -4196,7 +4196,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5383,7 +5383,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5397,7 +5397,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5420,7 +5420,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5434,7 +5434,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5504,7 +5504,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5518,7 +5518,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5673,7 +5673,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5687,7 +5687,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5710,7 +5710,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5724,7 +5724,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5794,7 +5794,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5808,7 +5808,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5971,7 +5971,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -5985,7 +5985,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6008,7 +6008,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6022,7 +6022,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6092,7 +6092,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6106,7 +6106,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6256,7 +6256,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6270,7 +6270,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6293,7 +6293,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6307,7 +6307,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6377,7 +6377,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6391,7 +6391,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6734,7 +6734,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6748,7 +6748,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6771,7 +6771,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6785,7 +6785,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6855,7 +6855,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -6869,7 +6869,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7024,7 +7024,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7038,7 +7038,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7061,7 +7061,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7075,7 +7075,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7145,7 +7145,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7159,7 +7159,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7328,7 +7328,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7342,7 +7342,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7365,7 +7365,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7379,7 +7379,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7449,7 +7449,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7463,7 +7463,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7613,7 +7613,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7627,7 +7627,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7650,7 +7650,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7664,7 +7664,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7734,7 +7734,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7748,7 +7748,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7984,7 +7984,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -7998,7 +7998,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8021,7 +8021,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8035,7 +8035,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8105,7 +8105,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8119,7 +8119,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8274,7 +8274,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8288,7 +8288,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8311,7 +8311,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8325,7 +8325,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8395,7 +8395,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8409,7 +8409,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8572,7 +8572,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8586,7 +8586,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8609,7 +8609,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8623,7 +8623,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8693,7 +8693,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8707,7 +8707,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8857,7 +8857,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8871,7 +8871,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8894,7 +8894,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8908,7 +8908,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8978,7 +8978,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -8992,7 +8992,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9488,7 +9488,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9502,7 +9502,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9525,7 +9525,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9539,7 +9539,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9609,7 +9609,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9623,7 +9623,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9778,7 +9778,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9792,7 +9792,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9815,7 +9815,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9829,7 +9829,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9899,7 +9899,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -9913,7 +9913,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10076,7 +10076,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10090,7 +10090,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10113,7 +10113,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10127,7 +10127,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10197,7 +10197,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10211,7 +10211,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10361,7 +10361,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10375,7 +10375,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10398,7 +10398,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10412,7 +10412,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10482,7 +10482,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -10496,7 +10496,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11191,7 +11191,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11205,7 +11205,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11228,7 +11228,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11242,7 +11242,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11312,7 +11312,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11326,7 +11326,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11481,7 +11481,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11495,7 +11495,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11518,7 +11518,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11532,7 +11532,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11602,7 +11602,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11616,7 +11616,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11779,7 +11779,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11793,7 +11793,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11816,7 +11816,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11830,7 +11830,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11900,7 +11900,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -11914,7 +11914,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12064,7 +12064,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12078,7 +12078,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12101,7 +12101,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12115,7 +12115,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12185,7 +12185,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12199,7 +12199,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12559,7 +12559,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12573,7 +12573,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12596,7 +12596,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12610,7 +12610,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12680,7 +12680,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12694,7 +12694,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12849,7 +12849,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12863,7 +12863,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12886,7 +12886,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12900,7 +12900,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12970,7 +12970,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -12984,7 +12984,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13147,7 +13147,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13161,7 +13161,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13184,7 +13184,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13198,7 +13198,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13268,7 +13268,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13282,7 +13282,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13432,7 +13432,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13446,7 +13446,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13469,7 +13469,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13483,7 +13483,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13553,7 +13553,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13567,7 +13567,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13802,7 +13802,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13816,7 +13816,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13839,7 +13839,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13853,7 +13853,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13923,7 +13923,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -13937,7 +13937,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14092,7 +14092,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14106,7 +14106,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14129,7 +14129,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14143,7 +14143,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14213,7 +14213,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14227,7 +14227,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14390,7 +14390,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14404,7 +14404,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14427,7 +14427,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14441,7 +14441,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14511,7 +14511,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14525,7 +14525,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14675,7 +14675,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14689,7 +14689,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14712,7 +14712,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14726,7 +14726,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14796,7 +14796,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -14810,7 +14810,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15627,7 +15627,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15641,7 +15641,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15664,7 +15664,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15678,7 +15678,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15748,7 +15748,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15762,7 +15762,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15917,7 +15917,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15931,7 +15931,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15954,7 +15954,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -15968,7 +15968,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16038,7 +16038,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16052,7 +16052,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16215,7 +16215,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16229,7 +16229,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16252,7 +16252,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16266,7 +16266,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16336,7 +16336,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16350,7 +16350,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16500,7 +16500,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16514,7 +16514,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16537,7 +16537,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16551,7 +16551,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16621,7 +16621,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16635,7 +16635,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16869,7 +16869,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16883,7 +16883,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16906,7 +16906,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16920,7 +16920,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -16990,7 +16990,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17004,7 +17004,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17159,7 +17159,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17173,7 +17173,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17196,7 +17196,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17210,7 +17210,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17280,7 +17280,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17294,7 +17294,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17457,7 +17457,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17471,7 +17471,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17494,7 +17494,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17508,7 +17508,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17578,7 +17578,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17592,7 +17592,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17742,7 +17742,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17756,7 +17756,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17779,7 +17779,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17793,7 +17793,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17863,7 +17863,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -17877,7 +17877,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18549,7 +18549,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18563,7 +18563,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18586,7 +18586,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18600,7 +18600,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18670,7 +18670,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18684,7 +18684,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18839,7 +18839,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18853,7 +18853,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18876,7 +18876,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18890,7 +18890,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18960,7 +18960,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -18974,7 +18974,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19137,7 +19137,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19151,7 +19151,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19174,7 +19174,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19188,7 +19188,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19258,7 +19258,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19272,7 +19272,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19422,7 +19422,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19436,7 +19436,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19459,7 +19459,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19473,7 +19473,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19543,7 +19543,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19557,7 +19557,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19792,7 +19792,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19806,7 +19806,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19829,7 +19829,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19843,7 +19843,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19913,7 +19913,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -19927,7 +19927,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20082,7 +20082,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20096,7 +20096,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20119,7 +20119,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20133,7 +20133,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20203,7 +20203,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20217,7 +20217,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20380,7 +20380,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20394,7 +20394,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20417,7 +20417,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20431,7 +20431,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20501,7 +20501,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20515,7 +20515,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20665,7 +20665,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20679,7 +20679,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20702,7 +20702,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20716,7 +20716,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20786,7 +20786,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises away from the roadway centerline.",
                     "maximum": 1,
                     "minimum": -1
                 },
@@ -20800,7 +20800,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Roadside feature running or cross slope, or \"unknown\".",
+                    "description": "Running slope along the roadside feature as rise divided by horizontal run, or \"unknown\". A positive value indicates that the surface rises along the roadway edge's forward direction.",
                     "maximum": 1,
                     "minimum": -1
                 },

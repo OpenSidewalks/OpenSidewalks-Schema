@@ -1,7 +1,8 @@
 import {
   RoadsidePresence,
   RoadsideSeparation,
-  RoadsideSlope,
+  RoadsideCrossSlope,
+  RoadsideIncline,
   RoadsideSurface,
   RoadsideWidth,
   SidewalkPresence,
@@ -55,31 +56,31 @@ export interface RoadsideFields {
   "sideslope:left:width"?: RoadsideWidth;
   "sideslope:right:width"?: RoadsideWidth;
 
-  "bike_lane:incline"?: RoadsideSlope;
-  "bike_lane:left:incline"?: RoadsideSlope;
-  "bike_lane:right:incline"?: RoadsideSlope;
-  "paved_shoulder:incline"?: RoadsideSlope;
-  "paved_shoulder:left:incline"?: RoadsideSlope;
-  "paved_shoulder:right:incline"?: RoadsideSlope;
-  "unpaved_shoulder:incline"?: RoadsideSlope;
-  "unpaved_shoulder:left:incline"?: RoadsideSlope;
-  "unpaved_shoulder:right:incline"?: RoadsideSlope;
-  "sideslope:incline"?: RoadsideSlope;
-  "sideslope:left:incline"?: RoadsideSlope;
-  "sideslope:right:incline"?: RoadsideSlope;
+  "bike_lane:incline"?: RoadsideIncline;
+  "bike_lane:left:incline"?: RoadsideIncline;
+  "bike_lane:right:incline"?: RoadsideIncline;
+  "paved_shoulder:incline"?: RoadsideIncline;
+  "paved_shoulder:left:incline"?: RoadsideIncline;
+  "paved_shoulder:right:incline"?: RoadsideIncline;
+  "unpaved_shoulder:incline"?: RoadsideIncline;
+  "unpaved_shoulder:left:incline"?: RoadsideIncline;
+  "unpaved_shoulder:right:incline"?: RoadsideIncline;
+  "sideslope:incline"?: RoadsideIncline;
+  "sideslope:left:incline"?: RoadsideIncline;
+  "sideslope:right:incline"?: RoadsideIncline;
 
-  "bike_lane:cross_slope"?: RoadsideSlope;
-  "bike_lane:left:cross_slope"?: RoadsideSlope;
-  "bike_lane:right:cross_slope"?: RoadsideSlope;
-  "paved_shoulder:cross_slope"?: RoadsideSlope;
-  "paved_shoulder:left:cross_slope"?: RoadsideSlope;
-  "paved_shoulder:right:cross_slope"?: RoadsideSlope;
-  "unpaved_shoulder:cross_slope"?: RoadsideSlope;
-  "unpaved_shoulder:left:cross_slope"?: RoadsideSlope;
-  "unpaved_shoulder:right:cross_slope"?: RoadsideSlope;
-  "sideslope:cross_slope"?: RoadsideSlope;
-  "sideslope:left:cross_slope"?: RoadsideSlope;
-  "sideslope:right:cross_slope"?: RoadsideSlope;
+  "bike_lane:cross_slope"?: RoadsideCrossSlope;
+  "bike_lane:left:cross_slope"?: RoadsideCrossSlope;
+  "bike_lane:right:cross_slope"?: RoadsideCrossSlope;
+  "paved_shoulder:cross_slope"?: RoadsideCrossSlope;
+  "paved_shoulder:left:cross_slope"?: RoadsideCrossSlope;
+  "paved_shoulder:right:cross_slope"?: RoadsideCrossSlope;
+  "unpaved_shoulder:cross_slope"?: RoadsideCrossSlope;
+  "unpaved_shoulder:left:cross_slope"?: RoadsideCrossSlope;
+  "unpaved_shoulder:right:cross_slope"?: RoadsideCrossSlope;
+  "sideslope:cross_slope"?: RoadsideCrossSlope;
+  "sideslope:left:cross_slope"?: RoadsideCrossSlope;
+  "sideslope:right:cross_slope"?: RoadsideCrossSlope;
 
   "bike_lane:separation"?: RoadsideSeparation;
   "bike_lane:left:separation"?: RoadsideSeparation;

@@ -294,10 +294,15 @@ export type RoadsideWidth =
   | "unknown";
 
 /**
- * Roadside feature running or cross slope, or "unknown".
+ * Running slope along the roadside feature as rise divided by horizontal run, or "unknown". A positive value indicates that the surface rises along the roadway edge's forward direction.
  * @minimum -1.0
  * @maximum 1.0
  */
-export type RoadsideSlope =
-  | number
-  | "unknown";
+export type RoadsideIncline = number | "unknown";
+
+/**
+ * Cross slope from the roadside feature's inner edge to its outer edge as rise divided by horizontal run, or "unknown". A positive value indicates that the surface rises away from the roadway centerline.
+ * @minimum -1.0
+ * @maximum 1.0
+ */
+export type RoadsideCrossSlope = number | "unknown";
