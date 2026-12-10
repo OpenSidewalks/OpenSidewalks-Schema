@@ -41,6 +41,7 @@
 		- [Custom Polygon](#custom-polygon)
 	- [Fields](#fields)
 		- [Fields Overview](#fields-overview)
+		- [Roadside fields](#roadside-fields)
 		- [List of fields](#list-of-fields)
 - [Validation](#validation)
 - [Resources](#resources)
@@ -446,7 +447,7 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=pedestrian` |
-| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot) |
+| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot)<br>[Roadside fields](#roadside-fields) |
 
 </details>
 
@@ -464,16 +465,16 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
 
 </details>
 
-<a id="living-street"></a>
+<a id="cycle-path"></a>
 
-<details><summary><b>Living Street</b></summary>
+<details><summary><b>Cycle Path</b></summary>
 
 |  |  |
 | --- | --- |
-| **Description** | A street designed with the interests of pedestrians and cyclists in mind by providing enriching and experiential spaces. |
+| **Description** | A path dedicated to cyclists and physically separated from vehicle traffic. |
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
-| **Identifying Fields** | `highway=living_street` |
+| **Identifying Fields** | `highway=cycleway` |
 | **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot) |
 
 </details>
@@ -490,6 +491,20 @@ While OpenSidewalks schema is centered around the pedestrian experience and acce
 
 In order to simplify the job of OpenSidewalks consuming applications when attempting to route pedestrians, we have included a [foot](#foot) field in all Edges and Zones to indicate whether an entity is safe to traverse by a pedestrian. We recommend applications clearly communicate the risk to pedestrians if they route users on entities with missing [foot](#foot) field or with `foot=no`.
 
+<a id="trunk-road"></a>
+
+<details><summary><b>Trunk Road</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A high-performance or high-importance road that doesn't meet the requirements for motorway, but is not classified as highway=primary either. |
+| **Subtype of** | _None_ |
+| **Geometry** | LineString |
+| **Identifying Fields** | `highway=trunk` |
+| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+
+</details>
+
 <a id="primary-street"></a>
 
 <details><summary><b>Primary Street</b></summary>
@@ -500,7 +515,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=primary` |
-| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot) |
+| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot)<br>[Roadside fields](#roadside-fields) |
 
 </details>
 
@@ -532,6 +547,20 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 
 </details>
 
+<a id="unclassified-road"></a>
+
+<details><summary><b>Unclassified Road</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A minor public road, typically at the lowest level of whatever administrative hierarchy is used in that jurisdiction. |
+| **Subtype of** | _None_ |
+| **Geometry** | LineString |
+| **Identifying Fields** | `highway=unclassified` |
+| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+
+</details>
+
 <a id="residential-street"></a>
 
 <details><summary><b>Residential Street</b></summary>
@@ -542,6 +571,20 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=residential` |
+| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+
+</details>
+
+<a id="living-street"></a>
+
+<details><summary><b>Living Street</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A street designed with the interests of pedestrians and cyclists in mind by providing enriching and experiential spaces. |
+| **Subtype of** | _None_ |
+| **Geometry** | LineString |
+| **Identifying Fields** | `highway=living_street` |
 | **Optional Fields** | All [optional fields of a primary street](#primary-street). |
 
 </details>
@@ -560,20 +603,6 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 
 </details>
 
-<a id="driveway"></a>
-
-<details><summary><b>Driveway</b></summary>
-
-|  |  |
-| --- | --- |
-| **Description** | The centerline of a driveway. Typically connects a residence or business to another road. |
-| **Subtype of** | [Service road](#service-road) |
-| **Geometry** | LineString |
-| **Identifying Fields** | `highway=service`, `service=driveway` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
-
-</details>
-
 <a id="alley"></a>
 
 <details><summary><b>Alley</b></summary>
@@ -584,6 +613,20 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | [Service road](#service-road) |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=service`, `service=alley` |
+| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+
+</details>
+
+<a id="driveway"></a>
+
+<details><summary><b>Driveway</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | The centerline of a driveway. Typically connects a residence or business to another road. |
+| **Subtype of** | [Service road](#service-road) |
+| **Geometry** | LineString |
+| **Identifying Fields** | `highway=service`, `service=driveway` |
 | **Optional Fields** | All [optional fields of a primary street](#primary-street). |
 
 </details>
@@ -602,30 +645,16 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 
 </details>
 
-<a id="unclassified-road"></a>
+<a id="track"></a>
 
-<details><summary><b>Unclassified Road</b></summary>
-
-|  |  |
-| --- | --- |
-| **Description** | A minor public road, typically at the lowest level of whatever administrative hierarchy is used in that jurisdiction. |
-| **Subtype of** | _None_ |
-| **Geometry** | LineString |
-| **Identifying Fields** | `highway=unclassified` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
-
-</details>
-
-<a id="trunk-road"></a>
-
-<details><summary><b>Trunk Road</b></summary>
+<details><summary><b>Track</b></summary>
 
 |  |  |
 | --- | --- |
-| **Description** | A high-performance or high-importance road that doesn't meet the requirements for motorway, but is not classified as highway=primary either. |
+| **Description** | A road for agricultural, forestry, or similar use, often unpaved. |
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
-| **Identifying Fields** | `highway=trunk` |
+| **Identifying Fields** | `highway=track` |
 | **Optional Fields** | All [optional fields of a primary street](#primary-street). |
 
 </details>
@@ -774,6 +803,48 @@ Points are features that are geometrically defined by a single latitude-longitud
 
 </details>
 
+<a id="bicycle-parking"></a>
+
+<details><summary><b>Bicycle Parking</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A facility for securing and parking bicycles. |
+| **Subtype of** | _None_ |
+| **Geometry** | Point |
+| **Identifying Fields** | `amenity=bicycle_parking` |
+| **Optional Fields** | _None_ |
+
+</details>
+
+<a id="street-cabinet"></a>
+
+<details><summary><b>Street Cabinet</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A ground-level utility equipment enclosure. |
+| **Subtype of** | _None_ |
+| **Geometry** | Point |
+| **Identifying Fields** | `man_made=street_cabinet` |
+| **Optional Fields** | _None_ |
+
+</details>
+
+<a id="public-transport-shelter"></a>
+
+<details><summary><b>Public Transport Shelter</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A shelter for waiting public transit passengers. |
+| **Subtype of** | _None_ |
+| **Geometry** | Point |
+| **Identifying Fields** | `amenity=shelter`, `shelter_type=public_transport` |
+| **Optional Fields** | _None_ |
+
+</details>
+
 <a id="public-transport-platform"></a>
 
 <details><summary><b>Public Transport Platform</b></summary>
@@ -856,6 +927,20 @@ Polygons describe 2-dimensional areas which are adjacent to pedestrian paths. Th
 
 </details>
 
+<a id="public-transport-shelter-polygon"></a>
+
+<details><summary><b>Public Transport Shelter</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | A shelter for waiting public transit passengers. |
+| **Subtype of** | _None_ |
+| **Geometry** | Polygon |
+| **Identifying Fields** | `amenity=shelter`, `shelter_type=public_transport` |
+| **Optional Fields** | _None_ |
+
+</details>
+
 ## List of Custom Entities
 
 <a id="list-of-custom-entities"></a>
@@ -925,6 +1010,24 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 - `numeric`: a number, either integer or decimal
 - `opening_hours`: serialized as a string, a specialized format for describing when a facility or asset is "open", as in accessible to the public.
 
+### Roadside fields
+
+Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`no` or `unknown`), `roadside:left` and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge’s forward direction, from `_u_id` to `_v_id`.
+
+`roadside:<side>:total_width` measures the full traversable area on that side, including any traversable shoulder and sideslope (0–500 meters or `unknown`). Follow project mapping guidelines for the outer boundary; by default, if there is a ditch, use its lowest point before the backslope.
+
+Roadside feature keys are `bike_lane` (a lane dedicated to cyclists within the roadway, not a separate [Cycle Path](#cycle-path)), `paved_shoulder`, `unpaved_shoulder`, and `sideslope` (traversable ground sloping away from the roadway). Presence uses `<feature>` or `<feature>:<side>` with `yes`, `no`, or `unknown`. Attributes use `<feature>:<attribute>` or `<feature>:<side>:<attribute>`, where `<side>` is `left` or `right`.
+
+Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` means a paved shoulder exists on at least one side). Prefer sided fields when the side is known (e.g., `paved_shoulder:left=yes` and `paved_shoulder:left:width=1.8`).
+
+| Attribute | Values |
+| --- | --- |
+| `surface` | `asphalt`, `chipseal`, `concrete`, `paving_stones`, `gravel`, `dirt`, `grass`, `sand`, or `unknown` |
+| `width` | 0–500 meters or `unknown` |
+| `incline` | Running slope as rise divided by horizontal run, from −1 to 1, or `unknown`. Positive rises in the roadway edge’s forward direction. |
+| `cross_slope` | Slope as rise divided by horizontal run, measured from the feature’s inner edge toward its outer edge, from −1 to 1, or `unknown`. Positive rises away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
+| `separation` | Primary separation along the feature’s inner edge (closest to the roadway centerline): `barrier`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
+
 ### List of fields
 
 <a id="list-of-fields"></a>
@@ -970,7 +1073,7 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 | --- | --- |
 | **Description** | The surface material of the path. Derived directly from the surface tag from OpenStreetMap. |
 | **Value type** | enum |
-| **Enumerated Values** | - _asphalt_<br>- _concrete_<br>- _gravel_<br>- _grass_<br>- _paved_<br>- _paving_stones_<br>- _unpaved_<br>- _dirt_<br>- _grass_paver_ |
+| **Enumerated Values** | - _asphalt_<br>- _chipseal_<br>- _concrete_<br>- _gravel_<br>- _grass_<br>- _paved_<br>- _paving_stones_<br>- _unpaved_<br>- _dirt_<br>- _grass_paver_<br>- _sand_ |
 
 </details>
 
@@ -1135,4 +1238,4 @@ Mapping guides, as well as resources for use in JOSM such as a tagging preset, a
 | 0.1 | 2023-08-11 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/32dad18) | - Minimal initial beta release of schema to unblock development of schema consuming applications |
 | 0.2 | 2024-01-30 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/9338af) | - Add required `_id` Field to [Edges](#edges)<br>- Update the documentation with regards to the [coordinate reference system](#coordinate-reference-system)<br>- Introduce the concept of [Core Entities](#core-entities) and [Adjacent Entities](#adjacent-entities) (formerly called "Extensions")<br>- Add [Zones](#zones) to [Core Entities](#core-entities)<br>- Add [Lines](#lines) and [Polygons](#polygons) to [Adjacent Entities](#adjacent-entities)<br>- Add [Schema Versions](#schema-versions) and [OpenSidewalks Dataset Metadata](#opensidewalks-dataset-metadata)<br>- Add [Pedestrian Zone](#pedestrian-zone) to [Zones](#zones)<br>- Add [Fence](#fence) to [Lines](#lines)<br>- Add [Building](#building) to [Polygons](#polygons)<br>- Add _additional fields_ to [Entity Attributes](#entity-attributes)<br>- Add [Motor Vehicle Roads](#motor-vehicle-roads) to [Edges](#edges) with justification<br>- Add [Climb](#climb) Field to [Steps](#steps) Edge in addition to the existing [Incline](#incline) Field<br>- Add [Opening Hours](#opening-hours) Field and include it to the existing [Building](#building) Fields<br>- Add [Generic Curb](#generic-curb) entity to [Nodes](#nodes)<br>- Add [Foot](#foot) Field to all [Edges](#edges) and [Zones](#zones)<br>- Change [Entity Type Inference](#entity-type-inference) to include the _geometry type_<br>- Fix lossiness of [Tactile Paving](#tactile-paving) Field<br>- Remove _crossing_ Field in favor of [crossing:markings](#crossing-markings) Field<br>- Add [Living Street](#living-street) to [Edges](#edges)<br>- Add _unclassified road_ to [Motor Vehicle Roads](#motor-vehicle-roads)<br>- Add _trunk road_ to [Motor Vehicle Roads](#motor-vehicle-roads)<br>- Require that the `_id` Field for all entities has at least one character |
 | 0.3 | 2026-01-27 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | - Add [Custom Points](#points-c)<br>- Add [Custom Lines](#lines-c)<br>- Add [Custom Polygons](#polygons-c)<br>- Add [Tree](#tree) to [Points](#points)<br>- Add [Tree Row](#tree-row) to [Lines](#lines)<br>- Add [Wood](#wood) to [Polygons](#polygons)<br>- Add [Leaf Type](#leaf-type) Field<br>- Add [Leaf Cycle](#leaf-cycle) Field<br>- Update documentation to improve clarity with regards to [Adjacent Entities](#adjacent-entities) (formerly called "Extensions") |
-| 0.4 | 2026-11-01 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | - Add roadside features support<br>- Add [Public Transport Platform](#public-transport-platform) to [Points](#points)<br>- Update project license to CC BY 4.0 |
+| 0.4 | 2026-12-10 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | - Add [Roadside Fields](#roadside-fields) to roadway Edges for presence, width, surface, incline, cross slope, and separation<br>- Add [Track](#track) to [Edges](#core-edges)<br>- Add [Cycle Path](#cycle-path) to [Edges](#core-edges)<br>- Add [Bicycle Parking](#bicycle-parking) to [Points](#adjacent-points)<br>- Add [Street Cabinet](#street-cabinet) to [Points](#adjacent-points)<br>- Add [Public Transport Platform](#public-transport-platform) to [Points](#adjacent-points)<br>- Add [Public Transport Shelter](#public-transport-shelter) to [Points](#adjacent-points)<br>- Add [Public Transport Shelter](#public-transport-shelter-polygon) to [Polygons](#adjacent-polygons)<br>- Add `chipseal` and `sand` to the [Surface](#surface) Field<br>- Add an [OpenStreetMap Taginfo project file](./taginfo.json)<br>- Update project license to [CC BY 4.0](./LICENSE) |
