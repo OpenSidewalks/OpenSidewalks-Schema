@@ -17,6 +17,6 @@ interface CustomZoneFields extends CustomZoneIdentifyingFields {
 }
 
 /**
- * A custom zone is a user-defined Polygon feature which is traversible. It can represent any custom zone (e.g., a public grassy zone).
+ * A custom zone is a user-defined Polygon feature which is traversable. It can represent any custom zone (e.g., a public grassy zone).
  */
 export type CustomZone = Feature<Polygon, CustomZoneFields>;

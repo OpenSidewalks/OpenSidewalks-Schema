@@ -17,6 +17,6 @@ interface CustomEdgeFields extends CustomEdgeIdentifyingFields {
 }
 
 /**
- * A custom edge is a user-defined, traversible LineString feature. It can represent any custom path (e.g., temporary detour route).
+ * A custom edge is a user-defined, traversable LineString feature. It can represent any custom path (e.g., temporary detour route).
  */
 export type CustomEdge = Feature<LineString, CustomEdgeFields>;
