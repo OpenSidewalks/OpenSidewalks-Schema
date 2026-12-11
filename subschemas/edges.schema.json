@@ -648,6 +648,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -2408,6 +2417,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -3991,6 +4009,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -5233,6 +5260,15 @@
                     "description": "Roadside feature width in meters, or \"unknown\".",
                     "maximum": 500,
                     "minimum": 0
+                },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
                 },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
@@ -6484,6 +6520,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -7726,6 +7771,15 @@
                     "description": "Roadside feature width in meters, or \"unknown\".",
                     "maximum": 500,
                     "minimum": 0
+                },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
                 },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
@@ -8970,6 +9024,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -10213,6 +10276,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -11455,6 +11527,15 @@
                     "description": "Roadside feature width in meters, or \"unknown\".",
                     "maximum": 500,
                     "minimum": 0
+                },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
                 },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
@@ -13066,6 +13147,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -14307,6 +14397,15 @@
                     "description": "Roadside feature width in meters, or \"unknown\".",
                     "maximum": 500,
                     "minimum": 0
+                },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
                 },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
@@ -15731,6 +15830,15 @@
                     "maximum": 500,
                     "minimum": 0
                 },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
+                },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",
                     "enum": [
@@ -16973,6 +17081,15 @@
                     "description": "Roadside feature width in meters, or \"unknown\".",
                     "maximum": 500,
                     "minimum": 0
+                },
+                "roadside": {
+                    "description": "Whether a roadside feature is present, absent, or unknown.",
+                    "enum": [
+                        "no",
+                        "unknown",
+                        "yes"
+                    ],
+                    "type": "string"
                 },
                 "roadside:left": {
                     "description": "Whether a roadside feature is present, absent, or unknown.",

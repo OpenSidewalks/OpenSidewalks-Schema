@@ -12,6 +12,7 @@ export interface RoadsideFields {
   "sidewalk:left"?: SidewalkPresence;
   "sidewalk:right"?: SidewalkPresence;
 
+  roadside?: RoadsidePresence;
   "roadside:left"?: RoadsidePresence;
   "roadside:right"?: RoadsidePresence;
   "roadside:left:total_width"?: RoadsideWidth;

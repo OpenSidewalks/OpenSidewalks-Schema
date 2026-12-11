@@ -7,6 +7,6 @@ interface BicycleParkingFields extends BasePointFields {
 }
 
 /**
- * A facility designed to secure and park bicycles.
+ * A facility for parking and securing bicycles.
  */
 export type BicycleParking = Feature<Point, BicycleParkingFields>;

@@ -113,7 +113,7 @@
         },
         "BicycleParking": {
             "additionalProperties": false,
-            "description": "A facility designed to secure and park bicycles.",
+            "description": "A facility for parking and securing bicycles.",
             "properties": {
                 "bbox": {
                     "anyOf": [
@@ -1638,7 +1638,7 @@
                     },
                     {
                         "$ref": "#/definitions/BicycleParking",
-                        "description": "A facility designed to secure and park bicycles."
+                        "description": "A facility for parking and securing bicycles."
                     },
                     {
                         "$ref": "#/definitions/StreetCabinet",
