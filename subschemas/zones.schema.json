@@ -425,7 +425,7 @@
                     "type": "string"
                 },
                 "surface": {
-                    "description": "A field for the surface material of the path.",
+                    "description": "The surface material, or \"unknown\".",
                     "enum": [
                         "asphalt",
                         "chipseal",
@@ -437,6 +437,7 @@
                         "paved",
                         "paving_stones",
                         "sand",
+                        "unknown",
                         "unpaved"
                     ],
                     "type": "string"
