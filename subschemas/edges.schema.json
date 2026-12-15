@@ -17754,10 +17754,6 @@
                         "description": "For flights of steps on footways and paths."
                     },
                     {
-                        "$ref": "#/definitions/Pedestrian",
-                        "description": "For a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized."
-                    },
-                    {
                         "$ref": "#/definitions/CyclePath",
                         "description": "A path dedicated to cyclists and physically separated from vehicle traffic."
                     },
@@ -17808,6 +17804,10 @@
                     {
                         "$ref": "#/definitions/LivingStreet",
                         "description": "A street designed with the interests of pedestrians and cyclists in mind by providing enriching and experiential spaces."
+                    },
+                    {
+                        "$ref": "#/definitions/Pedestrian",
+                        "description": "For a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized."
                     },
                     {
                         "$ref": "#/definitions/CustomEdge",

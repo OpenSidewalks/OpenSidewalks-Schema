@@ -1,7 +1,7 @@
 import { Feature, LineString } from "geojson";
 
-import { BaseEdgeFields } from "./base-edge-fields";
-import { RoadFields } from "./roads/road";
+import { BaseEdgeFields } from "../base-edge-fields";
+import { RoadFields } from "./road";
 
 /**
  * Fields that identify a living street.
