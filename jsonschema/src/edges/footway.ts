@@ -2,6 +2,7 @@ import { Feature, LineString } from "geojson";
 
 import { BaseEdgeFields } from "./base-edge-fields";
 import {
+  CrossSlope,
   Description,
   Incline,
   Length,
@@ -21,6 +22,7 @@ interface FootwayIdentifyingFields extends BaseEdgeFields {
  * Fields that apply to a footway.
  */
 export interface FootwayFields extends FootwayIdentifyingFields {
+  cross_slope?: CrossSlope;
   description?: Description;
   incline?: Incline;
   length?: Length;

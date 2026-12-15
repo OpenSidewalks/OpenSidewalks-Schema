@@ -17,6 +17,6 @@ interface CustomNodeFields extends CustomNodeIdentifyingFields {
 }
 
 /**
- * A custom node is a user-defined Point feature which is part of the traversible graph.
+ * A custom node is a user-defined Point feature which is part of the traversable graph.
  */
 export type CustomNode = Feature<Point, CustomNodeFields>;

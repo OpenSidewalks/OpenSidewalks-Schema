@@ -3,7 +3,7 @@ import { Footway } from "./footway";
 import { Sidewalk } from "./sidewalk";
 import { TrafficIsland } from "./traffic-island";
 import { Steps } from "./steps";
-import { Pedestrian } from "./pedestrian";
+import { Cycleway } from "./cycleway";
 
 import { PrimaryStreet } from "./roads/primary-street";
 import { SecondaryStreet } from "./roads/secondary-street";
@@ -15,7 +15,9 @@ import { Driveway } from "./roads/driveway";
 import { ParkingAisle } from "./roads/parking-aisle";
 import { TrunkRoad } from "./roads/trunk-road";
 import { UnclassifiedRoad } from "./roads/unclassified-road";
-import { LivingStreet } from "./living-street";
+import { Track } from "./roads/track";
+import { LivingStreet } from "./roads/living-street";
+import { Pedestrian } from "./roads/pedestrian";
 
 export type Edge =
   | Crossing
@@ -24,6 +26,7 @@ export type Edge =
   | TrafficIsland
   | Steps
   | Pedestrian
+  | Cycleway
   | PrimaryStreet
   | SecondaryStreet
   | TertiaryStreet
@@ -34,4 +37,5 @@ export type Edge =
   | ParkingAisle
   | TrunkRoad
   | UnclassifiedRoad
+  | Track
   | LivingStreet;

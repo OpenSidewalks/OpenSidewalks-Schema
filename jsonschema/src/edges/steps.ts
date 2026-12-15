@@ -3,6 +3,7 @@ import { Feature, LineString } from "geojson";
 import { BaseEdgeFields } from "./base-edge-fields";
 import {
   Climb,
+  CrossSlope,
   Description,
   Incline,
   Length,
@@ -23,6 +24,7 @@ interface StepsIdentifyingFields extends BaseEdgeFields {
  * Fields that apply to steps.
  */
 export interface StepsFields extends StepsIdentifyingFields {
+  cross_slope?: CrossSlope;
   description?: Description;
   incline?: Incline;
   length?: Length;
