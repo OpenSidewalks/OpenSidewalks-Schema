@@ -2396,12 +2396,6 @@
                     "minLength": 1,
                     "type": "string"
                 },
-                "cross_slope": {
-                    "description": "Transverse slope as rise divided by horizontal run. Positive values rise from left to right when facing the edge's forward direction.",
-                    "maximum": 1,
-                    "minimum": -1,
-                    "type": "number"
-                },
                 "foot": {
                     "description": "A field that indicates whether an edge can be used by pedestrians.",
                     "enum": [
@@ -17385,6 +17379,7 @@
         },
         "TrackFields": {
             "additionalProperties": false,
+            "description": "Fields that apply to a track.",
             "patternProperties": {
                 "^ext:.*$": {
                 }

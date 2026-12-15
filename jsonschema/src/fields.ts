@@ -32,7 +32,7 @@ export type Description = string;
  */
 export type Incline = number;
 /**
- * The transverse slope across a surface as rise divided by horizontal run.
+ * Transverse slope as rise divided by horizontal run. Positive values rise from left to right when facing the edge's forward direction.
  * @minimum -1.0
  * @maximum 1.0
  */
