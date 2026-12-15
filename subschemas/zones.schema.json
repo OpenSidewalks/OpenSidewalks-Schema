@@ -425,7 +425,7 @@
                     "type": "string"
                 },
                 "surface": {
-                    "description": "The surface material, or \"unknown\".",
+                    "description": "The surface material.",
                     "enum": [
                         "asphalt",
                         "chipseal",
@@ -437,7 +437,6 @@
                         "paved",
                         "paving_stones",
                         "sand",
-                        "unknown",
                         "unpaved"
                     ],
                     "type": "string"

@@ -1022,12 +1022,14 @@ Roadside feature keys are `bike_lane` (a lane dedicated to cyclists within the r
 
 Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` means a paved shoulder exists on at least one side). Prefer sided fields when the side is known (e.g., `paved_shoulder:left=yes` and `paved_shoulder:left:width=1.8`).
 
+Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the corresponding base field’s values plus `unknown`. For the unprefixed fields, omit the field if its value is unknown.
+
 | Attribute | Values |
 | --- | --- |
-| `surface` | Same values as [surface](#surface). |
-| `width` | Same values as [width](#width). |
-| `incline` | Same values as [incline](#incline). Positive values rise in the roadway edge’s forward direction. |
-| `cross_slope` | Same values as [cross_slope](#cross-slope), but measured from the feature’s inner edge toward its outer edge. Positive values rise away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
+| `surface` | [surface](#surface) values or `unknown`. |
+| `width` | [width](#width) values or `unknown`. |
+| `incline` | [incline](#incline) values or `unknown`. Positive values rise in the roadway edge’s forward direction. |
+| `cross_slope` | [cross_slope](#cross-slope) values or `unknown`, but measured from the feature’s inner edge toward its outer edge. Positive values rise away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
 | `separation` | Primary separation along the feature’s inner edge (closest to the roadway centerline): `barrier`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
 
 ### List of fields
@@ -1063,7 +1065,7 @@ Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` mean
 |  |  |
 | --- | --- |
 | **Description** | The running slope as rise divided by horizontal run. Positive values are uphill in the Edge’s forward direction; a 45-degree descent is `-1.0`. If derived from OpenStreetMap data, this is the maximum incline over the path. If derived from DEM data, it is more likely to be an underestimation. For steps, use [climb](#climb) for `up` or `down`. |
-| **Value type** | Numeric from −1 to 1, or `unknown`. |
+| **Value type** | Numeric from −1 to 1. |
 
 </details>
 
@@ -1074,7 +1076,7 @@ Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` mean
 |  |  |
 | --- | --- |
 | **Description** | The slope across an Edge, expressed as rise divided by horizontal run. Facing the Edge’s forward direction from `_u_id` to `_v_id`, a positive value means the right side is higher than the left. For example, `0.02` means a 2% rise from left to right. |
-| **Value type** | Numeric from −1 to 1, or `unknown`. |
+| **Value type** | Numeric from −1 to 1. |
 
 </details>
 
@@ -1084,9 +1086,9 @@ Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` mean
 
 |  |  |
 | --- | --- |
-| **Description** | The surface material. Can be derived from the OpenStreetMap `surface` tag. Use `unknown` when the material cannot be determined. |
+| **Description** | The surface material. Can be derived from the OpenStreetMap `surface` tag. |
 | **Value type** | enum |
-| **Enumerated Values** | - _asphalt_<br>- _chipseal_<br>- _concrete_<br>- _gravel_<br>- _grass_<br>- _paved_<br>- _paving_stones_<br>- _unpaved_<br>- _dirt_<br>- _grass_paver_<br>- _sand_<br>- _unknown_ |
+| **Enumerated Values** | - _asphalt_<br>- _chipseal_<br>- _concrete_<br>- _gravel_<br>- _grass_<br>- _paved_<br>- _paving_stones_<br>- _unpaved_<br>- _dirt_<br>- _grass_paver_<br>- _sand_ |
 
 </details>
 
@@ -1108,7 +1110,7 @@ Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` mean
 |  |  |
 | --- | --- |
 | **Description** | The width of an Edge in meters. |
-| **Value type** | Numeric from 0 to 500, or `unknown`. |
+| **Value type** | Numeric from 0 to 500. |
 
 </details>
 

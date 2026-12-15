@@ -10,7 +10,7 @@ export interface BaseEdgeFields {
   _id: EdgeID;
   _u_id: NodeID;
   _v_id: NodeID;
-  /** Transverse slope as rise divided by horizontal run, or "unknown". Positive values rise from left to right when facing the edge's forward direction. */
+  /** Transverse slope as rise divided by horizontal run. Positive values rise from left to right when facing the edge's forward direction. */
   cross_slope?: CrossSlope;
   foot?: Foot;
 }
