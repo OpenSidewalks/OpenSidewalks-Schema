@@ -10876,23 +10876,16 @@
                     "minLength": 1,
                     "type": "string"
                 },
-                "amenity": {
+                "public_transport": {
                     "enum": [
                         "shelter"
-                    ],
-                    "type": "string"
-                },
-                "shelter_type": {
-                    "enum": [
-                        "public_transport"
                     ],
                     "type": "string"
                 }
             },
             "required": [
                 "_id",
-                "amenity",
-                "shelter_type"
+                "public_transport"
             ],
             "type": "object"
         },
@@ -10990,23 +10983,16 @@
                     "minLength": 1,
                     "type": "string"
                 },
-                "amenity": {
+                "public_transport": {
                     "enum": [
                         "shelter"
-                    ],
-                    "type": "string"
-                },
-                "shelter_type": {
-                    "enum": [
-                        "public_transport"
                     ],
                     "type": "string"
                 }
             },
             "required": [
                 "_id",
-                "amenity",
-                "shelter_type"
+                "public_transport"
             ],
             "type": "object"
         },

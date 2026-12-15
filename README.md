@@ -840,7 +840,7 @@ Points are features that are geometrically defined by a single latitude-longitud
 | **Description** | A shelter for waiting public transit passengers. |
 | **Subtype of** | _None_ |
 | **Geometry** | Point |
-| **Identifying Fields** | `amenity=shelter`, `shelter_type=public_transport` |
+| **Identifying Fields** | `public_transport=shelter` |
 | **Optional Fields** | _None_ |
 
 </details>
@@ -936,7 +936,7 @@ Polygons describe 2-dimensional areas which are adjacent to pedestrian paths. Th
 | **Description** | A shelter for waiting public transit passengers. |
 | **Subtype of** | _None_ |
 | **Geometry** | Polygon |
-| **Identifying Fields** | `amenity=shelter`, `shelter_type=public_transport` |
+| **Identifying Fields** | `public_transport=shelter` |
 | **Optional Fields** | _None_ |
 
 </details>

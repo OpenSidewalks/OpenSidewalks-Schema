@@ -3,8 +3,7 @@ import { Feature, Polygon } from "geojson";
 import { BasePolygonFields } from "./base-polygon-fields";
 
 interface PublicTransportShelterPolygonFields extends BasePolygonFields {
-  amenity: "shelter";
-  shelter_type: "public_transport";
+  public_transport: "shelter";
 }
 
 /**
