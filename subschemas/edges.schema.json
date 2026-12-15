@@ -962,17 +962,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -2731,17 +2733,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -4317,17 +4321,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -5575,17 +5581,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -6828,17 +6836,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -8080,17 +8090,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -9332,17 +9344,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -10584,17 +10598,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -11836,17 +11852,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -13455,17 +13473,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -14706,17 +14726,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -16138,17 +16160,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
@@ -17390,17 +17414,19 @@
                     "minimum": 0
                 },
                 "sidewalk:left": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"
                 },
                 "sidewalk:right": {
-                    "description": "Whether a sidewalk is absent or its presence is unknown.",
+                    "description": "Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.",
                     "enum": [
                         "no",
+                        "separate",
                         "unknown"
                     ],
                     "type": "string"

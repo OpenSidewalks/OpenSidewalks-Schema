@@ -437,20 +437,6 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
 
 </details>
 
-<a id="pedestrian-road"></a>
-
-<details><summary><b>Pedestrian Road</b></summary>
-
-|  |  |
-| --- | --- |
-| **Description** | The centerline of a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized. |
-| **Subtype of** | _None_ |
-| **Geometry** | LineString |
-| **Identifying Fields** | `highway=pedestrian` |
-| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot)<br>[Roadside fields](#roadside-fields) |
-
-</details>
-
 <a id="steps"></a>
 
 <details><summary><b>Steps</b></summary>
@@ -501,7 +487,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=trunk` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot)<br>[Roadside fields](#roadside-fields) |
 
 </details>
 
@@ -515,7 +501,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=primary` |
-| **Optional Fields** | [width](#width)<br>[surface](#surface)<br>[incline](#incline)<br>[length](#length)<br>[description](#description)<br>[name](#name)<br>[foot](#foot)<br>[Roadside fields](#roadside-fields) |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -529,7 +515,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=secondary` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -543,7 +529,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=tertiary` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -557,7 +543,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=unclassified` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -571,7 +557,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=residential` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -585,7 +571,21 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=living_street` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
+
+</details>
+
+<a id="pedestrian-road"></a>
+
+<details><summary><b>Pedestrian Road</b></summary>
+
+|  |  |
+| --- | --- |
+| **Description** | The centerline of a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized. |
+| **Subtype of** | _None_ |
+| **Geometry** | LineString |
+| **Identifying Fields** | `highway=pedestrian` |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -599,7 +599,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=service` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -613,7 +613,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | [Service road](#service-road) |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=service`, `service=alley` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -627,7 +627,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | [Service road](#service-road) |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=service`, `service=driveway` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -641,7 +641,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | [Service road](#service-road) |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=service`, `service=parking_aisle` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -655,7 +655,7 @@ In order to simplify the job of OpenSidewalks consuming applications when attemp
 | **Subtype of** | _None_ |
 | **Geometry** | LineString |
 | **Identifying Fields** | `highway=track` |
-| **Optional Fields** | All [optional fields of a primary street](#primary-street). |
+| **Optional Fields** | All [optional fields of a trunk road](#trunk-road). |
 
 </details>
 
@@ -1012,7 +1012,9 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 
 ### Roadside fields
 
-Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`no` or `unknown`), `roadside`, `roadside:left`, and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge’s forward direction, from `_u_id` to `_v_id`.
+Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`separate`, `no`, or `unknown`), `roadside`, `roadside:left`, and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge’s forward direction, from `_u_id` to `_v_id`.
+
+Use `sidewalk:left=separate` or `sidewalk:right=separate` when the sidewalk on that side is mapped as a separate [Sidewalk](#sidewalk) edge. The tag does not replace the sidewalk edge.
 
 `roadside:<side>:total_width` measures the full traversable area on that side, including any traversable shoulder and sideslope (0–500 meters or `unknown`). Follow project mapping guidelines for the outer boundary; by default, if there is a ditch, use its lowest point before the backslope.
 

@@ -247,9 +247,10 @@ export type RoadsidePresence =
   | "unknown";
 
 /**
- * Whether a sidewalk is absent or its presence is unknown.
+ * Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.
  */
 export type SidewalkPresence =
+  | "separate"
   | "no"
   | "unknown";
 
