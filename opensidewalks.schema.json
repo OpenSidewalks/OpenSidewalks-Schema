@@ -2899,7 +2899,7 @@
             ],
             "type": "object"
         },
-        "CyclePath": {
+        "Cycleway": {
             "additionalProperties": false,
             "description": "A path dedicated to cyclists and physically separated from vehicle traffic.",
             "properties": {
@@ -2964,7 +2964,7 @@
                     ]
                 },
                 "properties": {
-                    "$ref": "#/definitions/CyclePathFields",
+                    "$ref": "#/definitions/CyclewayFields",
                     "description": "Properties associated with this feature."
                 },
                 "type": {
@@ -2982,7 +2982,7 @@
             ],
             "type": "object"
         },
-        "CyclePathFields": {
+        "CyclewayFields": {
             "additionalProperties": false,
             "patternProperties": {
                 "^ext:.*$": {
@@ -21358,7 +21358,7 @@
                         "description": "For flights of steps on footways and paths."
                     },
                     {
-                        "$ref": "#/definitions/CyclePath",
+                        "$ref": "#/definitions/Cycleway",
                         "description": "A path dedicated to cyclists and physically separated from vehicle traffic."
                     },
                     {

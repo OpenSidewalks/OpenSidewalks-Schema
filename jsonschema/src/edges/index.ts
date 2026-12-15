@@ -3,7 +3,7 @@ import { Footway } from "./footway";
 import { Sidewalk } from "./sidewalk";
 import { TrafficIsland } from "./traffic-island";
 import { Steps } from "./steps";
-import { CyclePath } from "./cycle-path";
+import { Cycleway } from "./cycleway";
 
 import { PrimaryStreet } from "./roads/primary-street";
 import { SecondaryStreet } from "./roads/secondary-street";
@@ -26,7 +26,7 @@ export type Edge =
   | TrafficIsland
   | Steps
   | Pedestrian
-  | CyclePath
+  | Cycleway
   | PrimaryStreet
   | SecondaryStreet
   | TertiaryStreet

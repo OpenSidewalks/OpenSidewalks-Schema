@@ -10,8 +10,11 @@ import {
   Width,
 } from "../fields";
 
-interface CyclePathFields extends BaseEdgeFields {
+interface CyclewayIdentifyingFields extends BaseEdgeFields {
   highway: "cycleway";
+}
+
+export interface CyclewayFields extends CyclewayIdentifyingFields {
   description?: Description;
   incline?: Incline;
   length?: Length;
@@ -23,4 +26,4 @@ interface CyclePathFields extends BaseEdgeFields {
 /**
  * A path dedicated to cyclists and physically separated from vehicle traffic.
  */
-export type CyclePath = Feature<LineString, CyclePathFields>;
+export type Cycleway = Feature<LineString, CyclewayFields>;
