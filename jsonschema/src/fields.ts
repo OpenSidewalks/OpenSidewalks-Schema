@@ -291,7 +291,7 @@ export type RoadsideCrossSlope = CrossSlope | "unknown";
  * Primary separation type on the inner edge of a roadside feature.
  */
 export type RoadsideSeparation =
-  | "barrier"
+  | "yes"
   | "bollard"
   | "fence"
   | "flex_post"

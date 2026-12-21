@@ -1030,7 +1030,7 @@ Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the 
 | `width` | [width](#width) values or `unknown`. |
 | `incline` | [incline](#incline) values or `unknown`. Positive values rise in the roadway edge’s forward direction. |
 | `cross_slope` | [cross_slope](#cross-slope) values or `unknown`, but measured from the feature’s inner edge toward its outer edge. Positive values rise away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
-| `separation` | Primary separation along the feature’s inner edge (closest to the roadway centerline): `barrier`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
+| `separation` | Primary separation along the feature’s inner edge (closest to the roadway centerline): `yes`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
 
 ### List of fields
 
