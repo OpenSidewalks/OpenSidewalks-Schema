@@ -1012,17 +1012,15 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 
 ### Roadside fields
 
-Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`separate`, `no`, or `unknown`), `roadside`, `roadside:left`, and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge’s forward direction, from `_u_id` to `_v_id`.
+Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`separate`, `no`, or `unknown`), `roadside:left`, and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge’s forward direction, from `_u_id` to `_v_id`.
 
 Use `sidewalk:left=separate` or `sidewalk:right=separate` when the sidewalk on that side is mapped as a separate [Sidewalk](#sidewalk) edge. The tag does not replace the sidewalk edge.
 
 `roadside:<side>:total_width` measures the full traversable area on that side, including any traversable shoulder and sideslope (0–500 meters or `unknown`). Follow project mapping guidelines for the outer boundary; by default, if there is a ditch, use its lowest point before the backslope.
 
-Roadside feature keys are `bike_lane` (a lane dedicated to cyclists within the roadway, not a separate [Cycleway](#cycleway)), `paved_shoulder`, `unpaved_shoulder`, and `sideslope` (traversable ground sloping away from the roadway). Presence uses `<feature>` or `<feature>:<side>` with `yes`, `no`, or `unknown`. Attributes use `<feature>:<attribute>` or `<feature>:<side>:<attribute>`, where `<side>` is `left` or `right`.
+Roadside feature keys are `bike_lane` (a lane dedicated to cyclists within the roadway, not a separate [Cycleway](#cycleway)), `paved_shoulder`, `unpaved_shoulder`, and `sideslope` (traversable ground sloping away from the roadway). Presence uses `<feature>:<side>` with `yes`, `no`, or `unknown`. Attributes use `<feature>:<side>:<attribute>`, where `<side>` is `left` or `right`.
 
-Use unsided fields when the side is unspecified (e.g., `paved_shoulder=yes` means a paved shoulder exists on at least one side). Prefer sided fields when the side is known (e.g., `paved_shoulder:left=yes` and `paved_shoulder:left:width=1.8`).
-
-Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the corresponding base field’s values plus `unknown`. For the unprefixed fields, omit the field if its value is unknown.
+Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the corresponding base field’s values plus `unknown`.
 
 | Attribute | Values |
 | --- | --- |
