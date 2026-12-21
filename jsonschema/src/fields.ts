@@ -26,11 +26,17 @@ export type CrossingMarkings =
  */
 export type Description = string;
 /**
- * A field for the estimated incline over a particular path, i.e. slope, i.e. grade, i.e. rise over run. If derived from OpenStreetMap data, this is the maximum incline over the path. If derived from DEM data, it is more likely to be an underestimation. Positive values indicate an uphill climb while negative are downhill. For example, a 45 degree downhill value for incline would be -1.0.
+ * The running slope as rise divided by horizontal run. Positive values rise in the edge's forward direction. If derived from OpenStreetMap data, this is the maximum incline over the path. If derived from DEM data, it is more likely to be an underestimation. A 45 degree downhill incline is -1.0.
  * @minimum -1.0
  * @maximum 1.0
  */
 export type Incline = number;
+/**
+ * Transverse slope as rise divided by horizontal run. Positive values rise from left to right when facing the edge's forward direction.
+ * @minimum -1.0
+ * @maximum 1.0
+ */
+export type CrossSlope = number;
 /**
  * A field for the length of an entity in meters. This field is always inferred from the geometry.
  * @minimum 0
@@ -41,10 +47,11 @@ export type Length = number;
  */
 export type Name = string;
 /**
- * A field for the surface material of the path.
+ * The surface material.
  */
 export type Surface =
   | "asphalt"
+  | "chipseal"
   | "concrete"
   | "gravel"
   | "grass"
@@ -52,7 +59,8 @@ export type Surface =
   | "paving_stones"
   | "unpaved"
   | "dirt"
-  | "grass_paver";
+  | "grass_paver"
+  | "sand";
 /**
  * A field for whether a curb has a tactile (textured) surface. Tactile paving is a system of textured ground surface indicators found on footpaths, stairs and public transportation platforms to assist pedestrians who are blind or visually impaired. A tactile paving area has a surface that is easy to detect using a long cane, typically because it is rougher than the surrounding surface area or has an embossed pattern.
  */
@@ -62,7 +70,7 @@ export type TactilePaving =
 | "contrasted"
 | "primitive";
 /**
- * A field for width of an entity in meters.
+ * The width in meters.
  * @minimum 0
  * @maximum 500
  */
@@ -228,8 +236,70 @@ TreeLeafCycle
  */
 export type CompatibleSchemaVersion =
 | "0.2"
-| "0.3";
+| "0.3"
+| "0.4";
+
 /**
  * A field for the schema id.
  */
 export type CompatibleSchemaURI = `https://sidewalks.washington.edu/opensidewalks/${CompatibleSchemaVersion}/schema.json`;
+
+/**
+ * Whether a roadside feature is present, absent, or unknown.
+ */
+export type RoadsidePresence =
+  | "yes"
+  | "no"
+  | "unknown";
+
+/**
+ * Whether a sidewalk is mapped as a separate edge, absent, or of unknown presence.
+ */
+export type SidewalkPresence =
+  | "separate"
+  | "no"
+  | "unknown";
+
+/**
+ * The roadside surface material, or "unknown".
+ */
+export type RoadsideSurface = Surface | "unknown";
+
+// The schema generator does not inherit numeric bounds through these unions.
+/**
+ * Roadside width in meters, or "unknown".
+ * @minimum 0
+ * @maximum 500
+ */
+export type RoadsideWidth = Width | "unknown";
+
+/**
+ * Running slope along a roadside feature as rise divided by horizontal run, or "unknown". Positive values rise in the roadway edge's forward direction.
+ * @minimum -1.0
+ * @maximum 1.0
+ */
+export type RoadsideIncline = Incline | "unknown";
+
+/**
+ * Cross slope as rise divided by horizontal run from the roadside feature's inner edge to its outer edge, or "unknown". Positive values rise away from the roadway centerline.
+ * @minimum -1.0
+ * @maximum 1.0
+ */
+export type RoadsideCrossSlope = CrossSlope | "unknown";
+
+/**
+ * Primary separation type on the inner edge of a roadside feature.
+ */
+export type RoadsideSeparation =
+  | "yes"
+  | "bollard"
+  | "fence"
+  | "flex_post"
+  | "guard_rail"
+  | "jersey_barrier"
+  | "kerb"
+  | "upright_reflector"
+  | "painted_line"
+  | "parking_lane"
+  | "none"
+  | "unknown";

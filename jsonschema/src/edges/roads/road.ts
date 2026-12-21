@@ -1,4 +1,5 @@
 import {
+    CrossSlope,
     Description,
     Foot,
     Incline,
@@ -7,11 +8,13 @@ import {
     Surface,
     Width,
   } from "../../fields";
+import { RoadsideFields } from "./roadside-fields";
 
 /**
  * Fields that apply to roads.
  */
-export interface RoadFields {
+export interface RoadFields extends RoadsideFields {
+    cross_slope?: CrossSlope;
     description?: Description;
     foot?: Foot;
     incline?: Incline;
